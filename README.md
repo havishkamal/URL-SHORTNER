@@ -6,7 +6,6 @@ Built with Python, Flask and SQLite.
 ## Run
     pip install -r requirements.txt
     python flask_app.py
-
-Open http://127.0.0.1:5000
+live demo:https://havishkamal.pythonanywhere.com/
 
 Never upload `links.db` or `secret.key` to GitHub.
